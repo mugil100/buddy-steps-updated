@@ -4,6 +4,7 @@ import Category from "./pages/Category";
 import Lesson from "./pages/Lesson";
 import Reward from "./pages/Reward";
 import CalmModeToggle from "./components/CalmModeToggle";
+import LessonExperience from "./pages/LessonExperience";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Route path="/category/:type" element={<Category />} />
         <Route path="/lesson/:type/:id" element={<Lesson />} />
         <Route path="/reward" element={<Reward />} />
+        <Route path="/feedback" element={<LessonExperience />} />
       </Routes>
     </BrowserRouter>
   );

@@ -1,0 +1,110 @@
+.feedback-container {
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: var(--card-bg);
+    /* Assuming there's a global variable, otherwise falls back */
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in;
+}
+
+.feedback-container h1 {
+    color: var(--primary-color, #4a90e2);
+    margin-bottom: 0.5rem;
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+.btn-submit {
+    padding: 12px 24px;
+    background-color: #ff9f43;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    font-weight: bold;
+}
+
+.btn-submit:hover {
+    transform: scale(1.05);
+    background-color: #ffb166;
+}
+
+.success-message {
+    padding: 2rem;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    margin: 2rem 0;
+    border: 2px solid #c3e6cb;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 2rem;
+    color: #666;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #ddd;
+    border-radius: 50px;
+    transition: all 0.3s;
+}
+
+.back-link:hover {
+    background-color: #eee;
+    color: #333;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

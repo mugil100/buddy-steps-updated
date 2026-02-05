@@ -7,6 +7,28 @@ export default function Home() {
 
     return (
         <div className="home-container">
+            <button
+                className="btn-feedback"
+                onClick={() => navigate("/feedback")}
+                style={{
+                    position: 'absolute',
+                    top: '20px',
+                    right: '20px',
+                    padding: '10px 20px',
+                    backgroundColor: '#6c5ce7',
+                    color: 'white',
+                    border: 'none',
+                    borderRadius: '25px',
+                    fontSize: '1rem',
+                    cursor: 'pointer',
+                    boxShadow: '0 4px 6px rgba(0,0,0,0.1)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px'
+                }}
+            >
+                📝 Review / Feedback
+            </button>
             <h1>Hello, tiny superhero! 🦸‍♂️</h1>
             <h1 className="home-title">✨ What do you want to learn? ✨</h1>
             <div className="category-grid">
